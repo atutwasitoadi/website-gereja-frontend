@@ -1,0 +1,83 @@
+@import "./variables.css";
+
+body {
+  font-family: var(--font-body);
+  background: var(--color-bg);
+  color: var(--color-navy);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, .font-heading {
+  font-family: var(--font-heading);
+  color: var(--color-navy);
+}
+
+a { color: var(--color-primary-dark); text-decoration: none; }
+a:hover { color: var(--color-primary); }
+
+.text-muted-soft { color: var(--color-muted); }
+.pre-line { white-space: pre-line; }
+
+/* Tombol */
+.btn-gold {
+  background: linear-gradient(135deg, #2f6df0, #1d4ed8);
+  color: #fff;
+  border: 0;
+  border-radius: 999px;
+  padding: 0.65rem 1.5rem;
+  font-weight: 600;
+  box-shadow: 0 6px 16px rgba(37, 99, 235, 0.28);
+  transition: background 0.2s, transform 0.2s;
+}
+.btn-gold:hover { background: linear-gradient(135deg, #2563eb, #1a43bd); color: #fff; transform: translateY(-1px); }
+.btn-gold:disabled { opacity: 0.6; transform: none; }
+
+.btn-outline-gold {
+  background: transparent;
+  color: var(--color-primary-dark);
+  border: 1.5px solid var(--color-primary);
+  border-radius: 999px;
+  padding: 0.6rem 1.4rem;
+  font-weight: 600;
+  transition: all 0.2s;
+}
+.btn-outline-gold:hover { background: var(--color-primary); color: #fff; }
+
+/* Kartu */
+.card-soft {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-soft);
+  transition: box-shadow 0.25s, transform 0.25s, border-color 0.25s;
+}
+.card-soft.hoverable:hover { box-shadow: var(--shadow-hover); transform: translateY(-3px); border-color: #b9d0fb; }
+
+/* Form */
+.form-control, .form-select {
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--color-border);
+  padding: 0.7rem 0.9rem;
+  background: #fbfdff;
+}
+.form-control:focus, .form-select:focus {
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 0.2rem rgba(37, 99, 235, 0.16);
+}
+
+/* Bagian halaman */
+.section { padding: 4.5rem 0; }
+.section-title { font-size: 2rem; margin-bottom: 0.4rem; }
+.section-subtitle { color: var(--color-muted); margin-bottom: 2.2rem; }
+
+/* Animasi: hanya memudar (tanpa transform agar modal tidak terpotong) */
+.fade-in { animation: fadeIn 0.4s ease; }
+@keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+
+.spinner-gold { color: var(--color-primary); }
+.empty-icon { font-size: 2.6rem; color: var(--color-primary); opacity: 0.7; }
+
+@media (max-width: 767px) {
+  .section { padding: 3rem 0; }
+  .section-title { font-size: 1.6rem; }
+}

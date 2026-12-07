@@ -1,0 +1,20 @@
+:root {
+  --color-bg: #f5f8fd;
+  --color-surface: #ffffff;
+  --color-primary: #2563eb;
+  --color-primary-dark: #1d4ed8;
+  --color-primary-soft: #e6efff;
+  --color-navy: #0f2a4a;
+  --color-muted: #5d6b82;
+  --color-border: #dce6f5;
+  --color-danger: #c0392b;
+  --color-success: #2e7d5b;
+
+  --font-body: "Inter", system-ui, sans-serif;
+  --font-heading: "Playfair Display", Georgia, serif;
+
+  --radius-sm: 12px;
+  --radius-md: 18px;
+  --shadow-soft: 0 6px 24px rgba(15, 42, 74, 0.07);
+  --shadow-hover: 0 14px 34px rgba(37, 99, 235, 0.16);
+}
